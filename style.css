@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 0;
+    color: #2c3e50;
+}
+
+/* Page container */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    color: #1f2d3d;
+    margin-bottom: 25px;
+}
+
+/* Card style blocks */
+.card, form, .box {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    transition: all 0.2s ease-in-out;
+}
+
+.card:hover, form:hover {
+    transform: translateY(-2px);
+}
+
+/* Inputs */
+select,
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #dce3ea;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+select:focus,
+input:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74,144,226,0.3);
+}
+
+/* Buttons */
+button {
+    background: #4a90e2;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #357ab8;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+th {
+    background: #4a90e2;
+    color: white;
+    text-align: left;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+/* Table hover effect */
+tr:hover {
+    background: #f6f9fc;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+a:hover {
+    color: #4a90e2;
+}
+
+/* Messages */
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
